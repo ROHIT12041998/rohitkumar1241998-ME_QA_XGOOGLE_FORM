@@ -37,7 +37,7 @@ public class TestCases {
 
         driver.get("https://docs.google.com/forms/d/e/1FAIpQLSep9LTMntH5YqIXa5nkiPKSs283kdwitBBhXWyZdAS-e4CxBQ/viewform");
         wrap.hardWait(5);
-
+        System.out.println("Navigated to Google Form");
         //  Name
         wrap.sendKeys(By.xpath("(//input[@type='text'])[1]"), "Crio Learner");
 
@@ -69,10 +69,7 @@ public class TestCases {
 
         wrap.sendKeys(By.xpath("//input[@aria-label='Minute']"), "30");
 
-//        wrap.click(By.xpath("//div[@role='listbox']"));
-//
-//        wrap.click(By.xpath("//span[text()='AM']"));
-
+        System.out.println("Submitting the form");
         // Submit
         wrap.click(By.xpath("//span[text()='Submit']"));
 
@@ -106,7 +103,7 @@ public class TestCases {
 
         driver.manage().window().maximize();
 
-        // ✅ Initialize wrapper AFTER driver
+        //Initialize wrapper AFTER driver
         wrap = new Wrappers(driver);
     }
 
